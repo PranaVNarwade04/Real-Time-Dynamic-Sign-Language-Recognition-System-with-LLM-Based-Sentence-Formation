@@ -1,0 +1,2 @@
+# Real-Time-Dynamic-Sign-Language-Recognition-System-with-LLM-Based-Sentence-Formation
+Developed an offline, real-time sign language translation system to bridge communication gaps for the hearing-impaired by converting dynamic ASL gestures into coherent speech. Built using Python, MediaPipe, LSTM, and an on-device LLM to capture gesture sequences and refine them into grammatically accurate sentences.
